@@ -264,10 +264,11 @@
     text-decoration: none;
 }
 .commit6 {
-    width: 100%;
+    max-width: 1200px;
     background: #f6f8f9;
     padding: 35px 13px 20px;
     box-sizing: border-box;
+    margin: auto;
 }
 
 .commit6-main {
