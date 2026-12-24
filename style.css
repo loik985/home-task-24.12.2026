@@ -263,3 +263,139 @@
     color: #71818b;
     text-decoration: none;
 }
+.commit6 {
+    width: 100%;
+    background: #f6f8f9;
+    padding: 35px 13px 20px;
+    box-sizing: border-box;
+}
+
+.commit6-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 45px;
+    min-height: 320px;
+    margin: auto;
+}
+.commit6-logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #20343d;
+    margin: auto;
+}
+
+.commit6-logo i {
+    color: #16a45a;
+}
+
+.commit6-socials {
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    color: #20343d;
+    margin-bottom: 15px;
+}
+
+.commit6-about p {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #30434d;
+    max-width: 210px;
+    margin: 0;
+}
+
+.commit6-main h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 400;
+    color: #333;
+    margin: 0 0 8px;
+}
+
+.commit6-articles {
+    flex: 1.1;
+}
+
+.commit6-article {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.commit6-article img {
+    width: 95px;
+    height: 69px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.commit6-article p {
+    font-size: 11px;
+    color: #30434d;
+    max-width: 145px;
+    margin: 0;
+}
+.commit6-search {
+    display: flex;
+    width: 100%;
+    height: 35px;
+    margin-bottom: 12px;
+}
+.commit6-search input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #c5d0d8;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+    padding: 0 8px;
+}
+.commit6-search button {
+    background: #78919d;
+    color: white;
+    border: none;
+    padding: 0 14px;
+    border-radius: 0 4px 4px 0;
+    font-size: 10px;
+    cursor: pointer;
+}
+.commit6-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.commit6-nav a {
+    text-decoration: none;
+    color: #30434d;
+    font-size: 11px;
+}
+.commit6-copyright {
+    border-top: 1px solid #aebbc1;
+    margin-top: 18px;
+    padding-top: 14px;
+    font-size: 11px;
+    color: #30434d;
+}
+.commit6-bottom {
+    border-top: 1px solid #9eafb8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+}
+.commit6-bottom-links {
+    display: flex;
+    gap: 12px;
+}
+.commit6-bottom a,
+.commit6-bottom p {
+    font-size: 9px;
+    color: #61737c;
+    font-style: italic;
+}
+.commit6-bottom a {
+    text-decoration: underline;
+}
+.commit6-bottom p {
+    margin: 0;
+}
