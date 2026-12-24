@@ -45,3 +45,62 @@
     width: 150px;
     border: none;
 }
+.blog {
+    max-width: 1200px;
+    margin: auto;
+}
+.blog h2 {
+    font-size: 48px;
+    font-weight: 400;
+    margin-bottom: 35px;
+    font-family: Georgia, serif;
+    color: #263943;
+}
+.blog-content {
+    display: flex;
+    gap: 48px;
+    align-items: flex-start;
+}
+.blog-featured {
+    width: 50%;
+}
+.blog-featured img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+}
+.blog-featured h3 {
+    font-size: 36px;
+    font-weight: 400;
+    font-family: Georgia, serif;
+    color: #263943;
+    margin: 10px 0 16px;
+}
+.blog-featured p {
+    font-size: 18px;
+    color: #263943;
+    margin: 0;
+    line-height: 1.4;
+}
+.blog-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.blog-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.blog-item img {
+    width: 300px;
+    height: 183px;
+    object-fit: cover;
+}
+.blog-item p {
+    font-size: 21px;
+    color: #263943;
+    line-height: 1.5;
+    margin: 0;
+}
